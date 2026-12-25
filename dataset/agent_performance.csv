@@ -1,0 +1,13 @@
+agent_id,team,avg_csat,escalation_rate,total_tickets
+AGT-01,billing,4.50,0.20,120
+AGT-02,billing,4.90,0.10,140
+AGT-03,billing,4.70,0.15,110
+AGT-04,technical,4.80,0.18,200
+AGT-05,technical,4.70,0.16,180
+AGT-06,technical,4.60,0.22,160
+AGT-07,technical,4.40,0.25,150
+AGT-08,account,4.85,0.09,90
+AGT-09,account,4.55,0.12,80
+AGT-10,account,4.40,0.14,70
+AGT-11,general,4.75,0.11,100
+AGT-12,general,4.30,0.19,95
